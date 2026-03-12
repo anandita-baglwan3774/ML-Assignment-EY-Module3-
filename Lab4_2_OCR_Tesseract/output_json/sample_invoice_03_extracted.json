@@ -1,0 +1,12 @@
+{
+  "filename": "sample_invoice_03.png",
+  "extracted_text": "INVOICE #003\nDate: 2024-02-10\nAmount: *45000\nEmail: contact@business.in",
+  "dates": [
+    "2024-02-10"
+  ],
+  "amounts": [],
+  "emails": [
+    "contact@business.in"
+  ],
+  "processing_timestamp": "2026-02-26T09:40:03.735883"
+}
